@@ -79,6 +79,26 @@ export default function LaunchpadScreen() {
           </Link>
         </Section>
 
+        {/* Premium Products */}
+        <Section gap="md">
+          <Text style={styles.sectionTitle}>Premium Products</Text>
+
+          <Link href="/(mv1)" asChild>
+            <Pressable>
+              <Card variant="elevated" padding="md">
+                <View style={styles.linkContent}>
+                  <Text style={[styles.linkTitle, { color: colors.primary }]}>
+                    Metallic V1 Builder
+                  </Text>
+                  <Text style={styles.linkDesc}>
+                    Premium app-builder skin powered by GeekRemix
+                  </Text>
+                </View>
+              </Card>
+            </Pressable>
+          </Link>
+        </Section>
+
         {/* Feature Preview */}
         <Section gap="md">
           <Text style={styles.sectionTitle}>Core Features</Text>
