@@ -1,0 +1,59 @@
+# Dependencies
+node_modules/
+/.pnp
+.pnp.js
+yarn.lock
+package-lock.json
+.yarn/install-state.gz
+
+# Testing
+/coverage
+
+# Production
+/build
+/dist
+.expo/
+.expo-shared/
+dist/
+npm-debug.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+web-build/
+
+# Misc
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.DS_Store
+*.pem
+.idea/
+*.swp
+*.swo
+*~
+.vscode/
+
+# Expo
+.expo/
+.expo-shared/
+dist/
+
+# Cache
+.eslintcache
+.tsbuildinfo
+.next/
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS
+Thumbs.db
+.DS_Store
