@@ -1,9 +1,11 @@
 import { Stack } from 'expo-router';
 import { colors } from '@/theme/tokens';
+import { BuilderProvider } from '@/lib/builder/BuilderContext';
 
 export default function RootLayout() {
   return (
-    <Stack
+    <BuilderProvider>
+      <Stack
       screenOptions={{
         headerStyle: {
           backgroundColor: colors.surfaceElevated
@@ -74,6 +76,7 @@ export default function RootLayout() {
           headerBackTitle: 'Back'
         }}
       />
-    </Stack>
+      </Stack>
+    </BuilderProvider>
   );
 }
